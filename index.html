@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QFC Investment Sandbox</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section>
+      <p class="eyebrow">finance@qfc</p>
+      <h1>Investment Sandbox</h1>
+      <p class="note">Simulador educacional. Não é recomendação financeira.</p>
+    </section>
+    <form id="form">
+      <label>Inicial<input id="initial" type="number" value="1000"></label>
+      <label>Aporte mensal<input id="monthly" type="number" value="250"></label>
+      <label>Juros ao mês (%)<input id="rate" type="number" step="0.1" value="0.8"></label>
+      <label>Meses<input id="months" type="number" value="36"></label>
+      <button>Simular</button>
+    </form>
+    <section class="cards">
+      <article><span>Total investido</span><strong id="invested"></strong></article>
+      <article><span>Valor final</span><strong id="final"></strong></article>
+      <article><span>Juros</span><strong id="interest"></strong></article>
+    </section>
+    <div class="chart" id="chart"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
